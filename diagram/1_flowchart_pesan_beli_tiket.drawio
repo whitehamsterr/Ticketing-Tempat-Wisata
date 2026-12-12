@@ -1,0 +1,154 @@
+<mxfile host="Electron">
+  <diagram id="fc-pembelian" name="Flowchart Pembelian Tiket">
+    <mxGraphModel dx="1484" dy="1773" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontStyle=1;fontSize=14;align=center;verticalAlign=top;whiteSpace=wrap;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Flowchart Pembelian Tiket Online (Pengunjung)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="280" x="160" y="-60" as="geometry" />
+        </mxCell>
+        <mxCell id="start" parent="1" style="rounded=1;arcSize=50;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Mulai&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="240" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" parent="1" style="rhombus;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Sudah login?&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="200" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="login" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Registrasi / login pengunjung&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="200" x="520" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" parent="1" style="rhombus;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Kuota cukup?&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="200" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Buat pesanan (menunggu bayar) dan kunci kuota&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="240" x="180" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="n5" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Proses pembayaran (simulasi)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="200" x="200" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="d3" parent="1" style="rhombus;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Pembayaran berhasil?&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="220" x="190" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="u9TKvPtVJplacIpkh-1C-10" edge="1" parent="1" source="gagal" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="u9TKvPtVJplacIpkh-1C-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gagal" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Pesanan batal / kedaluwarsa, kuota dikembalikan&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="510" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="n6" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Ubah status pesanan menjadi lunas&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="220" x="190" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="end" parent="1" style="rounded=1;arcSize=50;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Selesai&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="240" y="1180" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="start" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="100.00000000000006" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="d1" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="150.00000000000006" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="d1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Ya&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="d1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="login" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 12px;&quot;&gt;Tidak&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="login" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#000000;exitX=0.5;exitY=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" target="u9TKvPtVJplacIpkh-1C-3" value="">
+          <mxGeometry relative="1" x="0.0029" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="332.5" />
+            </Array>
+            <mxPoint x="424.79999999999995" y="333" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="d2" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="370" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="d2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="n3" value="Ya">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="d2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Tidak&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#000000;exitX=0.5;exitY=0;" value="">
+          <mxGeometry relative="1" x="-0.0036" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="360" />
+            </Array>
+            <mxPoint x="620" y="425" as="sourcePoint" />
+            <mxPoint x="410" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="n3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="625" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="n5" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="675" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="n5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="d3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="d3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="n6" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 12px;&quot;&gt;Ya&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="d3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="gagal" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 12px;&quot;&gt;Tidak&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="u9TKvPtVJplacIpkh-1C-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#000000;exitX=0.5;exitY=1;entryX=1;entryY=0.5;exitDx=0;exitDy=0;" target="end" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="n6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="1020.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="1070.0000000000002" as="sourcePoint" />
+            <mxPoint x="300" y="1100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#ffffff;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="1150" as="sourcePoint" />
+            <mxPoint x="300" y="1180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u9TKvPtVJplacIpkh-1C-3" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Pilih wisata, tanggal kunjungan, dan jumlah tiket&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="220" x="190" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="u9TKvPtVJplacIpkh-1C-5" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Buka website dan lihat informasi tiga wisata&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="260" x="170" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="u9TKvPtVJplacIpkh-1C-6" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Pilih metode pembayaran (QRIS / transfer / e-wallet)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="240" x="180" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="u9TKvPtVJplacIpkh-1C-7" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Terbitkan e-tiket dengan kode QR&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="260" x="170" y="1020" as="geometry" />
+        </mxCell>
+        <mxCell id="u9TKvPtVJplacIpkh-1C-8" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Tampilkan dan unduh e-tiket&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="260" x="170" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="u9TKvPtVJplacIpkh-1C-9" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Tampilkan pembayaran gagal&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="260" x="490" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="u9TKvPtVJplacIpkh-1C-11" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;html=1;whiteSpace=wrap;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Tampilkan pesan kuota tidak cukup&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="260" x="510" y="425" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

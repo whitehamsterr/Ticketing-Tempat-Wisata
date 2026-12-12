@@ -1,0 +1,14 @@
+{
+    "name": "kelompok/ticketing-wisata-puncak",
+    "description": "Website ticketing tiga tempat wisata di Puncak (PHP native MVC)",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "chillerlan/php-qrcode": "^5.0",
+        "dompdf/dompdf": "^3.0"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "platform-check": false
+    }
+}

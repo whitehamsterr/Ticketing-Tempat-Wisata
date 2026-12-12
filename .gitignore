@@ -1,0 +1,6 @@
+/vendor/
+/config/config.local.php
+/storage/logs/*.log
+/public/assets/img/wisata/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,8 @@
+# Arahkan semua permintaan ke folder public/ (untuk hosting yang document root-nya di folder proyek)
+Options -Indexes
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(app|config|database|storage|vendor)(/|$) - [F,L]
+    RewriteRule ^$ public/ [L]
+    RewriteRule ^((?!public/).*)$ public/$1 [L,NC]
+</IfModule>

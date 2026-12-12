@@ -1,0 +1,320 @@
+<mxfile host="Electron" pages="2">
+  <diagram id="cd-model" name="Class Diagram (Model)">
+    <mxGraphModel dx="1484" dy="604" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Pembayaran" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fontSize=13;fillColor=#ffffff;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Pembayaran&lt;/font&gt;" vertex="1">
+          <mxGeometry height="185" width="240" x="360" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Pembayaran_a" parent="Pembayaran" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 12px;&quot;&gt;- idPembayaran: int&lt;br&gt;- idPesanan: int&lt;br&gt;- metode: string&lt;br&gt;- statusBayar: string&lt;br&gt;- kodeReferensi: string&lt;br&gt;- waktuBayar: datetime&lt;/font&gt;" vertex="1">
+          <mxGeometry height="98" width="240" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Pembayaran_d" parent="Pembayaran" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="240" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="Pembayaran_m" parent="Pembayaran" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 12px;&quot;&gt;+ prosesBayar(metode): bool&lt;br&gt;+ simulasiBayar(): bool&lt;br&gt;+ konfirmasi(): void&lt;/font&gt;" vertex="1">
+          <mxGeometry height="53" width="240" y="132" as="geometry" />
+        </mxCell>
+        <mxCell id="Pengguna" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fontSize=13;fillColor=#ffffff;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 13px;&quot;&gt;Pengguna&lt;/font&gt;" vertex="1">
+          <mxGeometry height="215" width="240" x="40" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="Pengguna_a" parent="Pengguna" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 12px;&quot;&gt;- idPengguna: int&lt;br&gt;- nama: string&lt;br&gt;- email: string&lt;br&gt;- noHp: string&lt;br&gt;- password: string&lt;br&gt;- role: string&lt;br&gt;- createdAt: datetime&lt;/font&gt;" vertex="1">
+          <mxGeometry height="113" width="240" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Pengguna_d" parent="Pengguna" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="240" y="139" as="geometry" />
+        </mxCell>
+        <mxCell id="Pengguna_m" parent="Pengguna" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 12px;&quot;&gt;+ registrasi(): bool&lt;br&gt;+ login(email, password): bool&lt;br&gt;+ logout(): void&lt;br&gt;+ cekRole(): string&lt;/font&gt;" vertex="1">
+          <mxGeometry height="68" width="240" y="147" as="geometry" />
+        </mxCell>
+        <mxCell id="Pesanan" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fontSize=13;fillColor=#ffffff;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Pesanan&lt;/font&gt;" vertex="1">
+          <mxGeometry height="290" width="240" x="360" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="Pesanan_a" parent="Pesanan" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 12px;&quot;&gt;- idPesanan: int&lt;br&gt;- kodePesanan: string&lt;br&gt;- idPengguna: int&lt;br&gt;- idWisata: int&lt;br&gt;- tanggalKunjungan: date&lt;br&gt;- jumlahTiket: int&lt;br&gt;- totalHarga: float&lt;br&gt;- statusPesanan: string&lt;br&gt;- batasBayar: datetime&lt;br&gt;- createdAt: datetime&lt;/font&gt;" vertex="1">
+          <mxGeometry height="158" width="240" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Pesanan_d" parent="Pesanan" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="240" y="184" as="geometry" />
+        </mxCell>
+        <mxCell id="Pesanan_m" parent="Pesanan" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 12px;&quot;&gt;+ buatPesanan(): bool&lt;br&gt;+ hitungTotal(): float&lt;br&gt;+ ubahStatus(status): bool&lt;br&gt;+ batalkan(): bool&lt;br&gt;+ cekKedaluwarsa(): void&lt;br&gt;+ getRiwayat(idPengguna): array&lt;/font&gt;" vertex="1">
+          <mxGeometry height="98" width="240" y="192" as="geometry" />
+        </mxCell>
+        <mxCell id="Wisata" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fontSize=13;fillColor=#ffffff;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Wisata&lt;/font&gt;" vertex="1">
+          <mxGeometry height="215" width="240" x="680" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="Wisata_a" parent="Wisata" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 12px;&quot;&gt;- idWisata: int&lt;br&gt;- namaWisata: string&lt;br&gt;- deskripsi: string&lt;br&gt;- jamBuka: time&lt;br&gt;- jamTutup: time&lt;br&gt;- hargaTiket: float&lt;br&gt;- status: string&lt;/font&gt;" vertex="1">
+          <mxGeometry height="113" width="240" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Wisata_d" parent="Wisata" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="240" y="139" as="geometry" />
+        </mxCell>
+        <mxCell id="Wisata_m" parent="Wisata" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 12px;&quot;&gt;+ getDaftar(): array&lt;br&gt;+ getDetail(id): array&lt;br&gt;+ simpan(): bool&lt;br&gt;+ ubahHarga(harga): bool&lt;/font&gt;" vertex="1">
+          <mxGeometry height="68" width="240" y="147" as="geometry" />
+        </mxCell>
+        <mxCell id="ValidasiTiket" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fontSize=13;fillColor=#ffffff;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot;&gt;ValidasiTiket&lt;/font&gt;" vertex="1">
+          <mxGeometry height="200" width="240" x="40" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="ValidasiTiket_a" parent="ValidasiTiket" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 12px;&quot;&gt;- idValidasi: int&lt;br&gt;- idTiket: int&lt;br&gt;- idPetugas: int&lt;br&gt;- kodeDipindai: string&lt;br&gt;- hasil: string&lt;br&gt;- keterangan: string&lt;br&gt;- waktuScan: datetime&lt;/font&gt;" vertex="1">
+          <mxGeometry height="113" width="240" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ValidasiTiket_d" parent="ValidasiTiket" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="240" y="139" as="geometry" />
+        </mxCell>
+        <mxCell id="ValidasiTiket_m" parent="ValidasiTiket" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 12px;&quot;&gt;+ scan(kode): bool&lt;br&gt;+ validasi(): bool&lt;br&gt;+ catatLog(): void&lt;/font&gt;" vertex="1">
+          <mxGeometry height="53" width="240" y="147" as="geometry" />
+        </mxCell>
+        <mxCell id="Tiket" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fontSize=13;fillColor=#ffffff;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Tiket&lt;/font&gt;" vertex="1">
+          <mxGeometry height="200" width="240" x="360" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="Tiket_a" parent="Tiket" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 12px;&quot;&gt;- idTiket: int&lt;br&gt;- idPesanan: int&lt;br&gt;- kodeQr: string&lt;br&gt;- statusTiket: string&lt;br&gt;- waktuTerbit: datetime&lt;/font&gt;" vertex="1">
+          <mxGeometry height="83" width="240" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Tiket_d" parent="Tiket" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="240" y="109" as="geometry" />
+        </mxCell>
+        <mxCell id="Tiket_m" parent="Tiket" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 12px;&quot;&gt;+ terbitkan(): void&lt;br&gt;+ generateQr(): string&lt;br&gt;+ cekValid(): bool&lt;br&gt;+ tandaiTerpakai(): void&lt;br&gt;+ unduh(): file&lt;/font&gt;" vertex="1">
+          <mxGeometry height="83" width="240" y="117" as="geometry" />
+        </mxCell>
+        <mxCell id="KuotaHarian" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fontSize=13;fillColor=#ffffff;strokeColor=#000000;" value="&lt;font face=&quot;Times New Roman&quot;&gt;KuotaHarian&lt;/font&gt;" vertex="1">
+          <mxGeometry height="200" width="240" x="680" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="KuotaHarian_a" parent="KuotaHarian" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 12px;&quot;&gt;- idKuota: int&lt;br&gt;- idWisata: int&lt;br&gt;- tanggal: date&lt;br&gt;- kuotaTotal: int&lt;br&gt;- kuotaTerpakai: int&lt;/font&gt;" vertex="1">
+          <mxGeometry height="83" width="240" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="KuotaHarian_d" parent="KuotaHarian" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="240" y="109" as="geometry" />
+        </mxCell>
+        <mxCell id="KuotaHarian_m" parent="KuotaHarian" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 12px;&quot;&gt;+ hitungSisa(): int&lt;br&gt;+ cekKetersediaan(jumlah): bool&lt;br&gt;+ tahanKuota(jumlah): void&lt;br&gt;+ kembalikanKuota(jumlah): void&lt;br&gt;+ aturKuota(total): bool&lt;/font&gt;" vertex="1">
+          <mxGeometry height="83" width="240" y="117" as="geometry" />
+        </mxCell>
+        <mxCell id="x2" edge="1" parent="1" source="Pengguna" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.302;exitDx=0;exitDy=0;entryX=0;entryY=0.224;entryDx=0;entryDy=0;" target="Pesanan" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 12px;&quot;&gt;memesan&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x3" connectable="0" parent="x2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.78" as="geometry">
+            <mxPoint y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x4" connectable="0" parent="x2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.78" as="geometry">
+            <mxPoint y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x5" edge="1" parent="1" source="Wisata" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;fontSize=11;labelBackgroundColor=#ffffff;exitX=0;exitY=0.302;exitDx=0;exitDy=0;entryX=1;entryY=0.224;entryDx=0;entryDy=0;" target="Pesanan" value="dipesan">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x6" connectable="0" parent="x5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.78" as="geometry">
+            <mxPoint y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x7" connectable="0" parent="x5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.78" as="geometry">
+            <mxPoint y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x8" edge="1" parent="1" source="Pesanan" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;startArrow=diamondThin;startFill=1;startSize=12;" target="Pembayaran" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 12px;&quot;&gt;dibayar&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x9" connectable="0" parent="x8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.78" as="geometry">
+            <mxPoint x="16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x10" connectable="0" parent="x8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="0.78" as="geometry">
+            <mxPoint x="16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x11" edge="1" parent="1" source="Pesanan" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;startArrow=diamondThin;startFill=1;startSize=12;" target="Tiket" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 12px;&quot;&gt;menerbitkan&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x12" connectable="0" parent="x11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.78" as="geometry">
+            <mxPoint x="16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x13" connectable="0" parent="x11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.78" as="geometry">
+            <mxPoint x="16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x14" edge="1" parent="1" source="Wisata" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;startArrow=diamondThin;startFill=1;startSize=12;" target="KuotaHarian" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 12px;&quot;&gt;memiliki&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x15" connectable="0" parent="x14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.78" as="geometry">
+            <mxPoint x="16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x16" connectable="0" parent="x14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.78" as="geometry">
+            <mxPoint x="16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x17" edge="1" parent="1" source="Tiket" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;fontSize=11;labelBackgroundColor=#ffffff;exitX=0;exitY=0.375;exitDx=0;exitDy=0;entryX=1;entryY=0.375;entryDx=0;entryDy=0;" target="ValidasiTiket" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 12px;&quot;&gt;dipindai&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x18" connectable="0" parent="x17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.78" as="geometry">
+            <mxPoint y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x19" connectable="0" parent="x17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.78" as="geometry">
+            <mxPoint y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x20" edge="1" parent="1" source="Pengguna" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="ValidasiTiket" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 12px;&quot;&gt;memvalidasi (petugas)&lt;/font&gt;">
+          <mxGeometry relative="1" x="0.0074" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x21" connectable="0" parent="x20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.78" as="geometry">
+            <mxPoint x="16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x22" connectable="0" parent="x20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.78" as="geometry">
+            <mxPoint x="16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="x23" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=11;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 12px;&quot;&gt;Keterangan: belah ketupat hitam = komposisi (objek bagian tidak ada tanpa induknya); garis biasa = asosiasi. Atribut sesuai kolom tabel database, bertipe PHP.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="720" x="40" y="860" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="cd-mvc" name="Class Diagram (MVC)">
+    <mxGraphModel dx="1100" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="x2" value="Controller" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="5" width="200" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="x3" value="Model" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="5" width="200" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="Auth" value="AuthController" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fontSize=13;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="220" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="Auth_m" value="+ registrasi()&lt;br&gt;+ login()&lt;br&gt;+ logout()&lt;br&gt;+ cekAkses(role)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="Auth">
+          <mxGeometry y="26" width="220" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="WisataC" value="WisataController" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fontSize=13;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="158" width="220" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="WisataC_m" value="+ index()&lt;br&gt;+ detail(id)&lt;br&gt;+ simpan()&lt;br&gt;+ ubah(id)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="WisataC">
+          <mxGeometry y="26" width="220" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="KuotaC" value="KuotaController" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fontSize=13;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="276" width="220" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="KuotaC_m" value="+ cekKuota()&lt;br&gt;+ aturKuota()" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="KuotaC">
+          <mxGeometry y="26" width="220" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="PesananC" value="PesananController" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fontSize=13;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="364" width="220" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="PesananC_m" value="+ buat()&lt;br&gt;+ riwayat()&lt;br&gt;+ ubahStatus(id)&lt;br&gt;+ batalkan(id)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="PesananC">
+          <mxGeometry y="26" width="220" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="BayarC" value="PembayaranController" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fontSize=13;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="482" width="220" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="BayarC_m" value="+ bayar()&lt;br&gt;+ konfirmasi()" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="BayarC">
+          <mxGeometry y="26" width="220" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="TiketC" value="TiketController" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fontSize=13;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="570" width="220" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="TiketC_m" value="+ tampil(id)&lt;br&gt;+ unduh(id)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="TiketC">
+          <mxGeometry y="26" width="220" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="ValidC" value="ValidasiController" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fontSize=13;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="658" width="220" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="ValidC_m" value="+ scan()&lt;br&gt;+ validasi(kode)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="ValidC">
+          <mxGeometry y="26" width="220" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="LapC" value="LaporanController" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fontSize=13;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="746" width="220" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="LapC_m" value="+ dashboard()&lt;br&gt;+ laporan()&lt;br&gt;+ ekspor()&lt;br&gt;+ grafikEIS()" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="LapC">
+          <mxGeometry y="26" width="220" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="mPengguna" value="Pengguna" style="html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="540" y="40" width="170" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="mWisata" value="Wisata" style="html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="540" y="130" width="170" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="mKuota" value="KuotaHarian" style="html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="540" y="220" width="170" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="mPesanan" value="Pesanan" style="html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="540" y="330" width="170" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="mBayar" value="Pembayaran" style="html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="540" y="450" width="170" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="mTiket" value="Tiket" style="html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="540" y="560" width="170" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="mValid" value="ValidasiTiket" style="html=1;whiteSpace=wrap;fontStyle=1;fontSize=12;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="540" y="670" width="170" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="x4" value="" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="Auth" target="mPengguna">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x5" value="" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="WisataC" target="mWisata">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x6" value="" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="KuotaC" target="mKuota">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x7" value="" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="PesananC" target="mPesanan">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x8" value="" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="PesananC" target="mKuota">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x9" value="" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="PesananC" target="mWisata">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x10" value="" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="BayarC" target="mBayar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x11" value="" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="BayarC" target="mPesanan">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x12" value="" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="TiketC" target="mTiket">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x13" value="" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="ValidC" target="mValid">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x14" value="" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="ValidC" target="mTiket">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x15" value="" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="LapC" target="mPesanan">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x16" value="" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="LapC" target="mBayar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x17" value="" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="LapC" target="mWisata">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="x18" value="Panah putus-putus = controller memakai model. View berupa file PHP + Bootstrap di app/views (tidak digambar sebagai class). Semua model mengakses MySQL lewat satu koneksi database yang sama." style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="300" y="860" width="520" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,398 @@
+:root {
+  --twp-primary: #2E7D32;
+  --twp-primary-hover: #1B5E20;
+  --twp-primary-container: #E8F5E9;
+  --twp-secondary: #455A64;
+  --twp-neutral: #F6F7F4;
+  --twp-surface: #FFFFFF;
+  --twp-on-surface: #1F2933;
+  --twp-on-surface-muted: #52606D;
+  --twp-outline: #D5DAD3;
+  --twp-outline-strong: #7B8794;
+  --twp-disabled-bg: #E4E7EB;
+  --twp-disabled-text: #6B7580;
+  --twp-success: #1B5E20;
+  --twp-success-container: #E3F2E4;
+  --twp-warning: #8A5300;
+  --twp-warning-container: #FFF3D6;
+  --twp-error: #B3261E;
+  --twp-error-container: #FDE8E6;
+  --twp-info: #1565C0;
+  --twp-info-container: #E3F0FC;
+
+  --bs-primary: #2E7D32;
+  --bs-primary-rgb: 46, 125, 50;
+  --bs-secondary: #455A64;
+  --bs-secondary-rgb: 69, 90, 100;
+  --bs-body-bg: #F6F7F4;
+  --bs-body-color: #1F2933;
+  --bs-secondary-color: #52606D;
+  --bs-border-color: #D5DAD3;
+  --bs-border-radius: 8px;
+  --bs-border-radius-lg: 12px;
+  --bs-body-font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --bs-body-font-size: 1rem;
+  --bs-link-color: #2E7D32;
+  --bs-link-hover-color: #1B5E20;
+}
+
+body {
+  background-color: var(--twp-neutral);
+  color: var(--twp-on-surface);
+  font-family: var(--bs-body-font-family);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Tipografi */
+.headline-display { font-size: 28px; font-weight: 700; line-height: 1.2; }
+@media (min-width: 992px) {
+  .headline-display { font-size: 36px; line-height: 1.15; }
+}
+.headline-lg { font-size: 24px; font-weight: 700; line-height: 1.25; }
+.headline-md { font-size: 20px; font-weight: 600; line-height: 1.3; }
+.body-lg { font-size: 18px; font-weight: 400; line-height: 1.5; }
+.body-sm { font-size: 14px; font-weight: 400; line-height: 1.45; }
+.label-lg { font-size: 16px; font-weight: 600; line-height: 1.25; }
+.label-sm { font-size: 12px; font-weight: 600; line-height: 1.2; letter-spacing: 0.02em; }
+.tnum { font-variant-numeric: tabular-nums; font-feature-settings: 'tnum' 1; }
+.text-muted-twp { color: var(--twp-on-surface-muted); }
+
+/* Tombol */
+.btn {
+  min-height: 44px;
+  min-width: 44px;
+  padding: 10px 16px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background-color 120ms ease-out, border-color 120ms ease-out, color 120ms ease-out;
+}
+.btn:focus-visible, .form-control:focus-visible, .form-select:focus-visible, a:focus-visible {
+  outline: 3px solid var(--twp-primary);
+  outline-offset: 2px;
+  box-shadow: none;
+}
+.btn-primary {
+  --bs-btn-bg: #2E7D32;
+  --bs-btn-border-color: #2E7D32;
+  --bs-btn-hover-bg: #1B5E20;
+  --bs-btn-hover-border-color: #1B5E20;
+  --bs-btn-active-bg: #1B5E20;
+  --bs-btn-active-border-color: #1B5E20;
+  --bs-btn-disabled-bg: #E4E7EB;
+  --bs-btn-disabled-border-color: #E4E7EB;
+  --bs-btn-disabled-color: #6B7580;
+}
+.btn-outline-primary {
+  --bs-btn-color: #2E7D32;
+  --bs-btn-bg: #FFFFFF;
+  --bs-btn-border-color: #2E7D32;
+  --bs-btn-hover-color: #1B5E20;
+  --bs-btn-hover-bg: #E8F5E9;
+  --bs-btn-hover-border-color: #2E7D32;
+  --bs-btn-active-color: #1B5E20;
+  --bs-btn-active-bg: #E8F5E9;
+  --bs-btn-active-border-color: #1B5E20;
+}
+.btn-danger {
+  --bs-btn-bg: #B3261E;
+  --bs-btn-border-color: #B3261E;
+  --bs-btn-hover-bg: #8C1D18;
+  --bs-btn-hover-border-color: #8C1D18;
+}
+.btn-sm {
+  min-height: 36px;
+  padding: 6px 12px;
+  font-size: 14px;
+}
+
+/* Input & formulir */
+.form-label { font-size: 16px; font-weight: 600; margin-bottom: 6px; color: var(--twp-on-surface); }
+.form-control, .form-select {
+  min-height: 44px;
+  border-color: var(--twp-outline-strong);
+  border-radius: 8px;
+  font-size: 16px;
+  color: var(--twp-on-surface);
+  background-color: var(--twp-surface);
+}
+.form-control:focus, .form-select:focus {
+  border-color: var(--twp-primary);
+  box-shadow: none;
+}
+.form-control.is-invalid, .form-select.is-invalid {
+  background-color: var(--twp-error-container);
+  border-color: var(--twp-error);
+  background-image: none;
+}
+.invalid-feedback { color: var(--twp-error); font-size: 14px; font-weight: 400; }
+.form-text { color: var(--twp-on-surface-muted); font-size: 14px; }
+
+/* Kartu & elevasi datar */
+.card {
+  background-color: var(--twp-surface);
+  border: 1px solid var(--twp-outline);
+  border-radius: 12px;
+  box-shadow: none;
+}
+.dropdown-menu, .modal-content, .offcanvas {
+  box-shadow: 0 4px 12px rgba(31, 41, 51, 0.12);
+  border-color: var(--twp-outline);
+}
+
+/* Kartu wisata */
+.wisata-card {
+  transition: border-color 120ms ease-out;
+  overflow: hidden;
+}
+.wisata-card:hover {
+  border-color: var(--twp-primary);
+}
+.wisata-card-img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+  background-color: #E4E7EB;
+}
+
+/* Titik aksen wisata */
+.wisata-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 9999px;
+  flex-shrink: 0;
+}
+.dot-stroberi { background-color: #C62828; }
+.dot-kolam { background-color: #1565C0; }
+.dot-kelinci { background-color: #7B5B2E; }
+
+/* Badge status */
+.badge-status {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+.badge-status-menunggu { background-color: #FFF3D6; color: #8A5300; }
+.badge-status-lunas { background-color: #E3F2E4; color: #1B5E20; }
+.badge-status-terpakai { background-color: #E7ECEF; color: #37474F; }
+.badge-status-batal { background-color: #FDE8E6; color: #8C1D18; }
+.badge-status-kedaluwarsa { background-color: #ECEDEE; color: #4A4F55; }
+
+/* Indikator kuota */
+.kuota {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+.kuota-banyak { background-color: #E3F2E4; color: #1B5E20; }
+.kuota-menipis { background-color: #FFF3D6; color: #8A5300; }
+.kuota-habis { background-color: #FDE8E6; color: #B3261E; }
+.kuota-tutup { background-color: #ECEDEE; color: #4A4F55; }
+
+/* Alert */
+.alert { border: 0; border-radius: 8px; padding: 12px 16px; font-size: 15px; }
+.alert-success { background-color: #E3F2E4; color: #1B5E20; }
+.alert-warning { background-color: #FFF3D6; color: #8A5300; }
+.alert-danger, .alert-error { background-color: #FDE8E6; color: #B3261E; }
+.alert-info { background-color: #E3F0FC; color: #1565C0; }
+
+/* Navbar publik */
+.navbar-twp {
+  background-color: var(--twp-surface);
+  border-bottom: 1px solid var(--twp-outline);
+}
+.navbar-twp .nav-link {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  color: var(--twp-on-surface);
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+.navbar-twp .nav-link:hover, .navbar-twp .nav-link.active {
+  background-color: var(--twp-primary-container);
+  color: var(--twp-primary-hover);
+}
+
+/* Sidebar panel (admin & supervisor) */
+.sidebar-twp {
+  width: 256px;
+  background-color: var(--twp-surface);
+  border-right: 1px solid var(--twp-outline);
+  min-height: 100vh;
+  flex-shrink: 0;
+}
+.sidebar-twp .nav-link {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  color: var(--twp-on-surface);
+  font-weight: 600;
+  font-size: 15px;
+}
+.sidebar-twp .nav-link:hover { background-color: var(--twp-neutral); }
+.sidebar-twp .nav-link.active {
+  background-color: var(--twp-primary-container);
+  color: var(--twp-primary-hover);
+}
+
+/* Tabel admin */
+.table-twp { margin-bottom: 0; }
+.table-twp thead th {
+  background-color: var(--twp-neutral);
+  color: var(--twp-on-surface-muted);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  padding: 12px;
+  border-bottom: 1px solid var(--twp-outline);
+  white-space: nowrap;
+}
+.table-twp tbody td {
+  padding: 12px;
+  vertical-align: middle;
+  border-bottom: 1px solid var(--twp-outline);
+  font-size: 14px;
+}
+
+/* Stepper pemesanan */
+.stepper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+.stepper-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--twp-on-surface-muted);
+}
+.stepper-num {
+  width: 28px;
+  height: 28px;
+  border-radius: 9999px;
+  border: 1px solid var(--twp-outline-strong);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 13px;
+  background-color: var(--twp-surface);
+}
+.stepper-item.active { color: var(--twp-primary); font-weight: 600; }
+.stepper-item.active .stepper-num {
+  background-color: var(--twp-primary);
+  border-color: var(--twp-primary);
+  color: #FFFFFF;
+}
+.stepper-item.done .stepper-num {
+  background-color: var(--twp-primary-container);
+  border-color: var(--twp-primary);
+  color: var(--twp-primary-hover);
+}
+.stepper-line { flex: 1; height: 1px; background-color: var(--twp-outline); }
+
+/* Kartu opsi pilihan (radio kartu metode pembayaran / wisata) */
+.option-card {
+  display: block;
+  border: 1px solid var(--twp-outline-strong);
+  border-radius: 8px;
+  padding: 12px 16px;
+  cursor: pointer;
+  background-color: var(--twp-surface);
+  min-height: 44px;
+  transition: background-color 120ms ease-out, border-color 120ms ease-out;
+}
+.option-card:has(input:checked) {
+  border-color: var(--twp-primary);
+  background-color: var(--twp-primary-container);
+}
+
+/* E-tiket */
+.ticket-card {
+  background-color: var(--twp-surface);
+  border: 1px solid var(--twp-outline);
+  border-radius: 12px;
+  padding: 24px;
+}
+.qr-box {
+  background-color: #FFFFFF;
+  padding: 16px;
+  border: 1px solid var(--twp-outline);
+  border-radius: 8px;
+  display: inline-block;
+}
+.qr-box svg, .qr-box img {
+  width: 220px;
+  height: 220px;
+  display: block;
+}
+
+/* Scanner petugas gerbang */
+.scanner-result {
+  border-radius: 12px;
+  padding: 24px;
+  color: #FFFFFF;
+}
+.scanner-valid { background-color: #1B5E20; }
+.scanner-ditolak { background-color: #B3261E; }
+.scanner-result-title { font-size: 28px; font-weight: 700; line-height: 1.2; }
+#qr-reader { width: 100%; max-width: 420px; margin: 0 auto; border-radius: 8px; overflow: hidden; }
+
+/* Sticky bottom CTA di HP */
+@media (max-width: 767.98px) {
+  .sticky-cta-mobile {
+    position: sticky;
+    bottom: 0;
+    background-color: var(--twp-surface);
+    border-top: 1px solid var(--twp-outline);
+    padding: 12px 16px;
+    margin: 0 -12px;
+    z-index: 20;
+  }
+}
+
+/* Cetak e-tiket */
+@media print {
+  body { background: #FFFFFF !important; color: #000000 !important; }
+  .no-print, nav, aside, .navbar-twp, .sidebar-twp, footer, .btn, .alert { display: none !important; }
+  .main-panel { margin: 0 !important; padding: 0 !important; width: 100% !important; }
+  .ticket-card {
+    border: 1px solid #000000 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    page-break-inside: avoid;
+    margin-bottom: 16px;
+  }
+  .qr-box { border: 1px solid #000000 !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.001ms !important;
+    animation-duration: 0.001ms !important;
+  }
+}
